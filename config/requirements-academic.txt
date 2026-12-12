@@ -1,0 +1,21 @@
+
+# Data Science
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+
+# Python Development
+requests
+flask
+django
+streamlit
+pillow
+
+# Academic Tools
+jupyter
+jupyterlab
+notebook
+openpyxl
